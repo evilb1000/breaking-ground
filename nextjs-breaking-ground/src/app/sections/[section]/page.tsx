@@ -166,7 +166,7 @@ export default async function SectionPage({
   const mappedItems: LandingItem[] = items.map((article) => {
     const img = pickImage(article);
     const imageSrc = img
-      ? urlFor(img as SanityImageSource)?.width(900).height(600).fit("crop").url()
+      ? urlFor(img as SanityImageSource)?.width(900).height(600).fit("crop").auto("format").url()
       : null;
 
     // Prefer the article's own tag (articleTag → category → section).

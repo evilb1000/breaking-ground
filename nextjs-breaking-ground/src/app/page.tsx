@@ -169,20 +169,20 @@ const pickImage = (entry?: HomepageEntry | null) =>
 const entryImageUrl = (entry?: HomepageEntry | null, width = 1200, height = 800) => {
   const image = pickImage(entry);
   if (!image) return null;
-  if (image?.asset?._ref) return urlFor(image as SanityImageSource)?.width(width).height(height).fit("crop").url() ?? null;
-  return image?.asset?.url ?? null;
+  return (
+    urlFor(image as SanityImageSource)?.width(width).height(height).fit("crop").auto("format").url() ??
+    image?.asset?.url ??
+    null
+  );
 };
 
 const sanityImageUrl = (image?: SanityImageLike | null, width?: number, height?: number) => {
   if (!hasAsset(image)) return null;
-  if (image?.asset?._ref) {
-    let b = urlFor(image as SanityImageSource);
-    if (!b) return null;
-    if (width) b = b.width(width);
-    if (height) b = b.height(height);
-    return b.fit("max").url() ?? null;
-  }
-  return image?.asset?.url ?? null;
+  let b = urlFor(image as SanityImageSource);
+  if (!b) return image?.asset?.url ?? null;
+  if (width) b = b.width(width);
+  if (height) b = b.height(height);
+  return b.fit("max").auto("format").url() ?? image?.asset?.url ?? null;
 };
 
 const entryHref = (entry?: HomepageEntry | null) => articleHref(entry?.slug?.current);

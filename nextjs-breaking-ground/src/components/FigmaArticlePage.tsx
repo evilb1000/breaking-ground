@@ -142,7 +142,7 @@ export function relatedTitle(ref: RelatedRef | NextRef): string {
 export function imageSrc(img?: SanityImage, width = 1200): string | null {
   if (!img) return null;
   if (img.asset?._ref) {
-    const built = urlFor(img as SanityImageSource)?.width(width).url();
+    const built = urlFor(img as SanityImageSource)?.width(width).fit("max").auto("format").url();
     if (built) return built;
   }
   return img.asset?.url || img.assetUrl || null;
