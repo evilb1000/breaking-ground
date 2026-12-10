@@ -11,9 +11,9 @@
       "MoM_Change": 0.09564801530368246,
       "YoY_Change": 1.123324072955671,
       "change_since_mar2020": 11.019758652698581,
-      "avg_monthly_change_since_mar2020": 0.14747436965250088,
+      "avg_monthly_change_since_mar2020": 0.14747436965250094,
       "rank_in_cluster": 3,
-      "cluster_avg_monthly_change": 0.17023662899863315,
+      "cluster_avg_monthly_change": 0.1702366289986331,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -185,9 +185,9 @@
       "MoM_Change": -0.4358376467729951,
       "YoY_Change": 3.6770105083888187,
       "change_since_mar2020": 30.190031575073128,
-      "avg_monthly_change_since_mar2020": 0.33524064555470673,
+      "avg_monthly_change_since_mar2020": 0.33524064555470656,
       "rank_in_cluster": 2,
-      "cluster_avg_monthly_change": 0.17023662899863315,
+      "cluster_avg_monthly_change": 0.1702366289986331,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -359,9 +359,9 @@
       "MoM_Change": -0.16155088852988922,
       "YoY_Change": -1.1200000000000045,
       "change_since_mar2020": -1.2779552715655018,
-      "avg_monthly_change_since_mar2020": -0.014850392121105756,
+      "avg_monthly_change_since_mar2020": -0.014850392121105747,
       "rank_in_cluster": 5,
-      "cluster_avg_monthly_change": 0.17023662899863315,
+      "cluster_avg_monthly_change": 0.1702366289986331,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -535,7 +535,7 @@
       "change_since_mar2020": -0.40000000000000036,
       "avg_monthly_change_since_mar2020": -0.005063291139240511,
       "rank_in_cluster": 4,
-      "cluster_avg_monthly_change": 0.17023662899863315,
+      "cluster_avg_monthly_change": 0.1702366289986331,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -707,7 +707,7 @@
       "MoM_Change": 0.671759280351926,
       "YoY_Change": 5.4817989423602285,
       "change_since_mar2020": 44.421205519244744,
-      "avg_monthly_change_since_mar2020": 0.4750950662840336,
+      "avg_monthly_change_since_mar2020": 0.4750950662840337,
       "rank_in_cluster": 2,
       "cluster_avg_monthly_change": 0.3934385069587625,
       "sparkline_24m": {
@@ -881,7 +881,7 @@
       "MoM_Change": 0.5265193845095824,
       "YoY_Change": 4.868939047465308,
       "change_since_mar2020": 67.18012866333095,
-      "avg_monthly_change_since_mar2020": 0.6575274050405849,
+      "avg_monthly_change_since_mar2020": 0.6575274050405848,
       "rank_in_cluster": 1,
       "cluster_avg_monthly_change": 0.3934385069587625,
       "sparkline_24m": {
@@ -1055,7 +1055,7 @@
       "MoM_Change": 0.7087411407357441,
       "YoY_Change": 3.3199943238257354,
       "change_since_mar2020": 39.80337941628265,
-      "avg_monthly_change_since_mar2020": 0.43268187052692364,
+      "avg_monthly_change_since_mar2020": 0.4326818705269236,
       "rank_in_cluster": 3,
       "cluster_avg_monthly_change": 0.3934385069587625,
       "sparkline_24m": {
@@ -1229,7 +1229,7 @@
       "MoM_Change": 1.0470477735559158,
       "YoY_Change": 5.126226313480984,
       "change_since_mar2020": 38.20875912408759,
-      "avg_monthly_change_since_mar2020": 0.41370367467662905,
+      "avg_monthly_change_since_mar2020": 0.41370367467662894,
       "rank_in_cluster": 4,
       "cluster_avg_monthly_change": 0.3934385069587625,
       "sparkline_24m": {
@@ -1403,9 +1403,9 @@
       "MoM_Change": -4.633152536542413,
       "YoY_Change": 115.15906734017996,
       "change_since_mar2020": 279.0070713022982,
-      "avg_monthly_change_since_mar2020": 2.4761716278120596,
+      "avg_monthly_change_since_mar2020": 2.4761716278120605,
       "rank_in_cluster": 1,
-      "cluster_avg_monthly_change": 0.9522934365083391,
+      "cluster_avg_monthly_change": 0.9522934365083394,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -1577,9 +1577,9 @@
       "MoM_Change": -9.086946523752157,
       "YoY_Change": 11.519160007746516,
       "change_since_mar2020": 38.10583941605839,
-      "avg_monthly_change_since_mar2020": 0.8932104100314598,
+      "avg_monthly_change_since_mar2020": 0.8932104100314601,
       "rank_in_cluster": 2,
-      "cluster_avg_monthly_change": 0.9522934365083391,
+      "cluster_avg_monthly_change": 0.9522934365083394,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -1753,7 +1753,7 @@
       "change_since_mar2020": 57.93081395348838,
       "avg_monthly_change_since_mar2020": 0.5921113838076605,
       "rank_in_cluster": 10,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -1925,7 +1925,7 @@
       "MoM_Change": 0.0,
       "YoY_Change": -1.6025690829513346,
       "change_since_mar2020": 28.968771215207052,
-      "avg_monthly_change_since_mar2020": 0.3321172066525778,
+      "avg_monthly_change_since_mar2020": 0.33211720665257777,
       "rank_in_cluster": 6,
       "cluster_avg_monthly_change": 0.4382620209186233,
       "sparkline_24m": {
@@ -2099,7 +2099,7 @@
       "MoM_Change": -0.43008531932648725,
       "YoY_Change": 5.650006959230756,
       "change_since_mar2020": 54.241245136186755,
-      "avg_monthly_change_since_mar2020": 0.55699894987221,
+      "avg_monthly_change_since_mar2020": 0.5569989498722098,
       "rank_in_cluster": 2,
       "cluster_avg_monthly_change": 0.4382620209186233,
       "sparkline_24m": {
@@ -2273,9 +2273,9 @@
       "MoM_Change": 3.1874746863717487,
       "YoY_Change": 14.765951852510609,
       "change_since_mar2020": 47.33680814097792,
-      "avg_monthly_change_since_mar2020": 0.7263794497893535,
+      "avg_monthly_change_since_mar2020": 0.726379449789354,
       "rank_in_cluster": 10,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -2447,9 +2447,9 @@
       "MoM_Change": -0.7637952865253459,
       "YoY_Change": 18.454090264200985,
       "change_since_mar2020": 36.37945551501544,
-      "avg_monthly_change_since_mar2020": 0.5901204285934581,
+      "avg_monthly_change_since_mar2020": 0.5901204285934579,
       "rank_in_cluster": 15,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -2621,9 +2621,9 @@
       "MoM_Change": 2.7233003469990926,
       "YoY_Change": 32.92035986895713,
       "change_since_mar2020": 111.7885532591415,
-      "avg_monthly_change_since_mar2020": 1.068732770982783,
+      "avg_monthly_change_since_mar2020": 1.0687327709827832,
       "rank_in_cluster": 2,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -2795,9 +2795,9 @@
       "MoM_Change": 7.099326642221642,
       "YoY_Change": 21.65061290212246,
       "change_since_mar2020": 69.80022034520748,
-      "avg_monthly_change_since_mar2020": 0.7093391549398066,
+      "avg_monthly_change_since_mar2020": 0.7093391549398067,
       "rank_in_cluster": 12,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -2971,7 +2971,7 @@
       "change_since_mar2020": 177.0940379403794,
       "avg_monthly_change_since_mar2020": 1.3976519363257245,
       "rank_in_cluster": 1,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -3145,7 +3145,7 @@
       "change_since_mar2020": 100.16316639741518,
       "avg_monthly_change_since_mar2020": 0.9227167976578478,
       "rank_in_cluster": 7,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -3317,9 +3317,9 @@
       "MoM_Change": -0.6750528526040843,
       "YoY_Change": 23.864739059425595,
       "change_since_mar2020": 122.55981759656652,
-      "avg_monthly_change_since_mar2020": 1.0658920597073116,
+      "avg_monthly_change_since_mar2020": 1.0658920597073114,
       "rank_in_cluster": 3,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -3491,9 +3491,9 @@
       "MoM_Change": 1.4686841856665764,
       "YoY_Change": 7.8125738037882,
       "change_since_mar2020": 67.98528058877645,
-      "avg_monthly_change_since_mar2020": 0.6653370354243828,
+      "avg_monthly_change_since_mar2020": 0.665337035424383,
       "rank_in_cluster": 14,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -3665,9 +3665,9 @@
       "MoM_Change": 2.5269088462832268,
       "YoY_Change": 7.710867986826024,
       "change_since_mar2020": 70.74835886214443,
-      "avg_monthly_change_since_mar2020": 0.7019104199237838,
+      "avg_monthly_change_since_mar2020": 0.701910419923784,
       "rank_in_cluster": 13,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -3839,9 +3839,9 @@
       "MoM_Change": 4.784744109443998,
       "YoY_Change": 34.145645080321266,
       "change_since_mar2020": 98.30658627087197,
-      "avg_monthly_change_since_mar2020": 0.9347720814657051,
+      "avg_monthly_change_since_mar2020": 0.9347720814657049,
       "rank_in_cluster": 6,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -4013,9 +4013,9 @@
       "MoM_Change": 5.4018674111376805,
       "YoY_Change": 39.594992245410644,
       "change_since_mar2020": 94.67187500000001,
-      "avg_monthly_change_since_mar2020": 0.9423468193584829,
+      "avg_monthly_change_since_mar2020": 0.9423468193584831,
       "rank_in_cluster": 5,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -4187,9 +4187,9 @@
       "MoM_Change": -2.1356588423496503,
       "YoY_Change": -6.069947784110595,
       "change_since_mar2020": 50.30783938814534,
-      "avg_monthly_change_since_mar2020": 0.7336289601236661,
+      "avg_monthly_change_since_mar2020": 0.7336289601236664,
       "rank_in_cluster": 9,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -4361,9 +4361,9 @@
       "MoM_Change": 0.7687407520314979,
       "YoY_Change": 10.741167416509828,
       "change_since_mar2020": 125.32765273311897,
-      "avg_monthly_change_since_mar2020": 1.0501555946008143,
+      "avg_monthly_change_since_mar2020": 1.0501555946008139,
       "rank_in_cluster": 4,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -4537,7 +4537,7 @@
       "change_since_mar2020": 73.47284345047925,
       "avg_monthly_change_since_mar2020": 0.7204150141629672,
       "rank_in_cluster": 11,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -4709,9 +4709,9 @@
       "MoM_Change": 3.5935142977257026,
       "YoY_Change": 10.98174624901755,
       "change_since_mar2020": 81.66001734605376,
-      "avg_monthly_change_since_mar2020": 0.7745353287591846,
+      "avg_monthly_change_since_mar2020": 0.7745353287591843,
       "rank_in_cluster": 8,
-      "cluster_avg_monthly_change": 0.8669289234543515,
+      "cluster_avg_monthly_change": 0.8669289234543514,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -4883,7 +4883,7 @@
       "MoM_Change": 0.10872727829589691,
       "YoY_Change": 1.3843180922899476,
       "change_since_mar2020": 38.20718816067654,
-      "avg_monthly_change_since_mar2020": 0.41282371162198755,
+      "avg_monthly_change_since_mar2020": 0.4128237116219875,
       "rank_in_cluster": 5,
       "cluster_avg_monthly_change": 0.4382620209186233,
       "sparkline_24m": {
@@ -5057,9 +5057,9 @@
       "MoM_Change": 0.07965763696993898,
       "YoY_Change": 1.4410922900448775,
       "change_since_mar2020": 30.966211358734736,
-      "avg_monthly_change_since_mar2020": 0.3453596681403253,
+      "avg_monthly_change_since_mar2020": 0.3453596681403252,
       "rank_in_cluster": 26,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -5231,9 +5231,9 @@
       "MoM_Change": -0.10799673167786793,
       "YoY_Change": 6.094312427839442,
       "change_since_mar2020": 55.308478320905806,
-      "avg_monthly_change_since_mar2020": 0.5639046557300988,
+      "avg_monthly_change_since_mar2020": 0.563904655730099,
       "rank_in_cluster": 15,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -5405,7 +5405,7 @@
       "MoM_Change": 0.0,
       "YoY_Change": -0.40042809200065743,
       "change_since_mar2020": 38.744258466329335,
-      "avg_monthly_change_since_mar2020": 0.4193328035946403,
+      "avg_monthly_change_since_mar2020": 0.4193328035946405,
       "rank_in_cluster": 7,
       "cluster_avg_monthly_change": 0.5093015757414308,
       "sparkline_24m": {
@@ -5579,7 +5579,7 @@
       "MoM_Change": -0.0004876027013212935,
       "YoY_Change": 4.137913524767056,
       "change_since_mar2020": 47.01362007168459,
-      "avg_monthly_change_since_mar2020": 0.4906557674616696,
+      "avg_monthly_change_since_mar2020": 0.49065576746166956,
       "rank_in_cluster": 6,
       "cluster_avg_monthly_change": 0.5093015757414308,
       "sparkline_24m": {
@@ -5753,7 +5753,7 @@
       "MoM_Change": 0.36464994581506127,
       "YoY_Change": 3.86826577213758,
       "change_since_mar2020": 50.18334550766983,
-      "avg_monthly_change_since_mar2020": 0.5196198533360417,
+      "avg_monthly_change_since_mar2020": 0.5196198533360418,
       "rank_in_cluster": 5,
       "cluster_avg_monthly_change": 0.5093015757414308,
       "sparkline_24m": {
@@ -5927,7 +5927,7 @@
       "MoM_Change": 0.0,
       "YoY_Change": -0.03526331190023302,
       "change_since_mar2020": 60.848289738430594,
-      "avg_monthly_change_since_mar2020": 0.6138366168578883,
+      "avg_monthly_change_since_mar2020": 0.6138366168578882,
       "rank_in_cluster": 2,
       "cluster_avg_monthly_change": 0.5093015757414308,
       "sparkline_24m": {
@@ -6101,7 +6101,7 @@
       "MoM_Change": -0.11788246662737457,
       "YoY_Change": 2.3994335967385156,
       "change_since_mar2020": 38.10528156698148,
-      "avg_monthly_change_since_mar2020": 0.4121387138657972,
+      "avg_monthly_change_since_mar2020": 0.4121387138657973,
       "rank_in_cluster": 8,
       "cluster_avg_monthly_change": 0.5093015757414308,
       "sparkline_24m": {
@@ -6797,9 +6797,9 @@
       "MoM_Change": -0.10677191980851133,
       "YoY_Change": 4.4331257711842555,
       "change_since_mar2020": 45.86733466933869,
-      "avg_monthly_change_since_mar2020": 0.48820178380757656,
+      "avg_monthly_change_since_mar2020": 0.4882017838075767,
       "rank_in_cluster": 4,
-      "cluster_avg_monthly_change": 0.9522934365083391,
+      "cluster_avg_monthly_change": 0.9522934365083394,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -6971,9 +6971,9 @@
       "MoM_Change": -0.12910375247017053,
       "YoY_Change": 2.259553846411817,
       "change_since_mar2020": 46.242605915267795,
-      "avg_monthly_change_since_mar2020": 0.494057061450208,
+      "avg_monthly_change_since_mar2020": 0.49405706145020806,
       "rank_in_cluster": 3,
-      "cluster_avg_monthly_change": 0.9522934365083391,
+      "cluster_avg_monthly_change": 0.9522934365083394,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -7145,7 +7145,7 @@
       "MoM_Change": 0.7884326379066595,
       "YoY_Change": -1.0624911865840692,
       "change_since_mar2020": 50.200905722519565,
-      "avg_monthly_change_since_mar2020": 0.5272801185574144,
+      "avg_monthly_change_since_mar2020": 0.5272801185574145,
       "rank_in_cluster": 4,
       "cluster_avg_monthly_change": 0.5093015757414308,
       "sparkline_24m": {
@@ -7319,7 +7319,7 @@
       "MoM_Change": 0.6880180935854064,
       "YoY_Change": 4.599270438654043,
       "change_since_mar2020": 50.73462125063549,
-      "avg_monthly_change_since_mar2020": 0.5265465807946106,
+      "avg_monthly_change_since_mar2020": 0.5265465807946108,
       "rank_in_cluster": 4,
       "cluster_avg_monthly_change": 0.4382620209186233,
       "sparkline_24m": {
@@ -7493,9 +7493,9 @@
       "MoM_Change": 0.7599665394708266,
       "YoY_Change": 7.819435656724688,
       "change_since_mar2020": 32.945570003023896,
-      "avg_monthly_change_since_mar2020": 0.40982629944039123,
+      "avg_monthly_change_since_mar2020": 0.4098262994403912,
       "rank_in_cluster": 5,
-      "cluster_avg_monthly_change": 0.9522934365083391,
+      "cluster_avg_monthly_change": 0.9522934365083394,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -7667,7 +7667,7 @@
       "MoM_Change": 3.8661569936470244,
       "YoY_Change": 24.551945871962396,
       "change_since_mar2020": 54.70809943865276,
-      "avg_monthly_change_since_mar2020": 0.5665598950600683,
+      "avg_monthly_change_since_mar2020": 0.5665598950600685,
       "rank_in_cluster": 1,
       "cluster_avg_monthly_change": 0.4382620209186233,
       "sparkline_24m": {
@@ -8015,7 +8015,7 @@
       "MoM_Change": 0.0,
       "YoY_Change": 1.3982836518265136,
       "change_since_mar2020": 10.951219512195129,
-      "avg_monthly_change_since_mar2020": 0.1318158348578159,
+      "avg_monthly_change_since_mar2020": 0.13181583485781584,
       "rank_in_cluster": 6,
       "cluster_avg_monthly_change": 0.3934385069587625,
       "sparkline_24m": {
@@ -8189,7 +8189,7 @@
       "MoM_Change": 0.6960081883316149,
       "YoY_Change": 2.5147620701632545,
       "change_since_mar2020": 21.65704863973619,
-      "avg_monthly_change_since_mar2020": 0.2498071903665878,
+      "avg_monthly_change_since_mar2020": 0.24980719036658788,
       "rank_in_cluster": 5,
       "cluster_avg_monthly_change": 0.3934385069587625,
       "sparkline_24m": {
@@ -8363,7 +8363,7 @@
       "MoM_Change": 1.6242866308715742,
       "YoY_Change": 5.445605265155711,
       "change_since_mar2020": 45.26468222043443,
-      "avg_monthly_change_since_mar2020": 0.47795723554164815,
+      "avg_monthly_change_since_mar2020": 0.477957235541648,
       "rank_in_cluster": 7,
       "cluster_avg_monthly_change": 0.7173366886898044,
       "sparkline_24m": {
@@ -8537,9 +8537,9 @@
       "MoM_Change": 1.8438399106797798,
       "YoY_Change": 5.532163417415245,
       "change_since_mar2020": 49.04241948153967,
-      "avg_monthly_change_since_mar2020": 0.51343426175768,
+      "avg_monthly_change_since_mar2020": 0.5134342617576803,
       "rank_in_cluster": 21,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -8713,7 +8713,7 @@
       "change_since_mar2020": 53.71805896805895,
       "avg_monthly_change_since_mar2020": 0.5618925828412422,
       "rank_in_cluster": 16,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -8885,9 +8885,9 @@
       "MoM_Change": 1.594122882193948,
       "YoY_Change": 5.341564489255357,
       "change_since_mar2020": 42.36316397228639,
-      "avg_monthly_change_since_mar2020": 0.45450538505562754,
+      "avg_monthly_change_since_mar2020": 0.4545053850556275,
       "rank_in_cluster": 24,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -9061,7 +9061,7 @@
       "change_since_mar2020": 56.339518900343634,
       "avg_monthly_change_since_mar2020": 0.5741163856916178,
       "rank_in_cluster": 13,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -9233,9 +9233,9 @@
       "MoM_Change": 1.8664974840543702,
       "YoY_Change": 5.708671310396114,
       "change_since_mar2020": 51.977601156069355,
-      "avg_monthly_change_since_mar2020": 0.5400927676112595,
+      "avg_monthly_change_since_mar2020": 0.5400927676112597,
       "rank_in_cluster": 19,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -9407,9 +9407,9 @@
       "MoM_Change": 1.9451344894393379,
       "YoY_Change": 5.954984002273031,
       "change_since_mar2020": 44.27165685449956,
-      "avg_monthly_change_since_mar2020": 0.47181171978965913,
+      "avg_monthly_change_since_mar2020": 0.47181171978965897,
       "rank_in_cluster": 22,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -9583,7 +9583,7 @@
       "change_since_mar2020": 40.07775020678247,
       "avg_monthly_change_since_mar2020": 0.42991256735697086,
       "rank_in_cluster": 25,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -9755,9 +9755,9 @@
       "MoM_Change": 0.4469238725044623,
       "YoY_Change": 6.520250732855176,
       "change_since_mar2020": 35.688399661303976,
-      "avg_monthly_change_since_mar2020": 0.3883818130463044,
+      "avg_monthly_change_since_mar2020": 0.3883818130463043,
       "rank_in_cluster": 1,
-      "cluster_avg_monthly_change": 0.17023662899863315,
+      "cluster_avg_monthly_change": 0.1702366289986331,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -10103,9 +10103,9 @@
       "MoM_Change": 1.915712804588969,
       "YoY_Change": 5.573455520835035,
       "change_since_mar2020": 50.705701078582436,
-      "avg_monthly_change_since_mar2020": 0.5278972384807424,
+      "avg_monthly_change_since_mar2020": 0.5278972384807422,
       "rank_in_cluster": 20,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -10277,9 +10277,9 @@
       "MoM_Change": 1.4774498840405756,
       "YoY_Change": 5.3507191673100705,
       "change_since_mar2020": 42.79922480620156,
-      "avg_monthly_change_since_mar2020": 0.45614197613586027,
+      "avg_monthly_change_since_mar2020": 0.4561419761358604,
       "rank_in_cluster": 23,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -10799,7 +10799,7 @@
       "MoM_Change": -3.1755459677266042,
       "YoY_Change": 74.40749775324177,
       "change_since_mar2020": 173.51543624161076,
-      "avg_monthly_change_since_mar2020": 1.7298233263048566,
+      "avg_monthly_change_since_mar2020": 1.729823326304857,
       "rank_in_cluster": 1,
       "cluster_avg_monthly_change": 0.7173366886898044,
       "sparkline_24m": {
@@ -10973,7 +10973,7 @@
       "MoM_Change": 0.5715545807805106,
       "YoY_Change": 6.178937499606752,
       "change_since_mar2020": 51.88748874887491,
-      "avg_monthly_change_since_mar2020": 0.5346452258441209,
+      "avg_monthly_change_since_mar2020": 0.5346452258441204,
       "rank_in_cluster": 5,
       "cluster_avg_monthly_change": 0.7173366886898044,
       "sparkline_24m": {
@@ -11321,9 +11321,9 @@
       "MoM_Change": 0.28166020088218324,
       "YoY_Change": 10.375978942579536,
       "change_since_mar2020": 53.97098821396193,
-      "avg_monthly_change_since_mar2020": 0.5613690129057297,
+      "avg_monthly_change_since_mar2020": 0.56136901290573,
       "rank_in_cluster": 17,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -11497,7 +11497,7 @@
       "change_since_mar2020": 54.7015329125338,
       "avg_monthly_change_since_mar2020": 0.5687983081696522,
       "rank_in_cluster": 14,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -11669,9 +11669,9 @@
       "MoM_Change": 0.7087062231648507,
       "YoY_Change": 13.265068652548276,
       "change_since_mar2020": 61.48571428571428,
-      "avg_monthly_change_since_mar2020": 0.6157113865365496,
+      "avg_monthly_change_since_mar2020": 0.6157113865365492,
       "rank_in_cluster": 4,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -11843,9 +11843,9 @@
       "MoM_Change": 0.7962456986727336,
       "YoY_Change": 11.626743979945807,
       "change_since_mar2020": 60.60018214936248,
-      "avg_monthly_change_since_mar2020": 0.6065898993516003,
+      "avg_monthly_change_since_mar2020": 0.6065898993516002,
       "rank_in_cluster": 7,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -12017,9 +12017,9 @@
       "MoM_Change": 0.9253215148704286,
       "YoY_Change": 12.10130317812646,
       "change_since_mar2020": 60.819343065693445,
-      "avg_monthly_change_since_mar2020": 0.6089153022477852,
+      "avg_monthly_change_since_mar2020": 0.6089153022477855,
       "rank_in_cluster": 6,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -12191,9 +12191,9 @@
       "MoM_Change": 0.6895689909799371,
       "YoY_Change": 13.319695710541446,
       "change_since_mar2020": 61.44444444444444,
-      "avg_monthly_change_since_mar2020": 0.6133087358215223,
+      "avg_monthly_change_since_mar2020": 0.613308735821522,
       "rank_in_cluster": 5,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -12365,9 +12365,9 @@
       "MoM_Change": 0.6614935950163681,
       "YoY_Change": 13.83825767924749,
       "change_since_mar2020": 62.036111111111104,
-      "avg_monthly_change_since_mar2020": 0.620801242735916,
+      "avg_monthly_change_since_mar2020": 0.6208012427359161,
       "rank_in_cluster": 3,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -12539,9 +12539,9 @@
       "MoM_Change": 0.6558340434284453,
       "YoY_Change": 13.522846273147856,
       "change_since_mar2020": 59.18308550185875,
-      "avg_monthly_change_since_mar2020": 0.598391746086739,
+      "avg_monthly_change_since_mar2020": 0.5983917460867387,
       "rank_in_cluster": 8,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -12715,7 +12715,7 @@
       "change_since_mar2020": 63.33520599250937,
       "avg_monthly_change_since_mar2020": 0.6323455951599805,
       "rank_in_cluster": 1,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -12887,9 +12887,9 @@
       "MoM_Change": 0.7672708153985723,
       "YoY_Change": 11.724009813781567,
       "change_since_mar2020": 58.55363636363635,
-      "avg_monthly_change_since_mar2020": 0.5912453131658936,
+      "avg_monthly_change_since_mar2020": 0.5912453131658938,
       "rank_in_cluster": 11,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -13061,9 +13061,9 @@
       "MoM_Change": 0.6045128523688665,
       "YoY_Change": 13.493907107725445,
       "change_since_mar2020": 62.40482822655524,
-      "avg_monthly_change_since_mar2020": 0.6241745975702719,
+      "avg_monthly_change_since_mar2020": 0.6241745975702718,
       "rank_in_cluster": 2,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -13237,7 +13237,7 @@
       "change_since_mar2020": 56.529574861367834,
       "avg_monthly_change_since_mar2020": 0.580347122339833,
       "rank_in_cluster": 12,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -13411,7 +13411,7 @@
       "change_since_mar2020": 52.59963269054179,
       "avg_monthly_change_since_mar2020": 0.5489039395630677,
       "rank_in_cluster": 18,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -13583,9 +13583,9 @@
       "MoM_Change": 0.060435723967170285,
       "YoY_Change": 12.87305653184012,
       "change_since_mar2020": 58.192949907235636,
-      "avg_monthly_change_since_mar2020": 0.5938571039531954,
+      "avg_monthly_change_since_mar2020": 0.5938571039531952,
       "rank_in_cluster": 9,
-      "cluster_avg_monthly_change": 0.5536899960771723,
+      "cluster_avg_monthly_change": 0.5536899960771724,
       "sparkline_24m": {
         "window_months": 24,
         "periods": [
@@ -13757,7 +13757,7 @@
       "MoM_Change": -1.4131661659749655,
       "YoY_Change": 8.639792415352993,
       "change_since_mar2020": 29.73765996343691,
-      "avg_monthly_change_since_mar2020": 0.5427442925983108,
+      "avg_monthly_change_since_mar2020": 0.5427442925983105,
       "rank_in_cluster": 3,
       "cluster_avg_monthly_change": 0.4382620209186233,
       "sparkline_24m": {

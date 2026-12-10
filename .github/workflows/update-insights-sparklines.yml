@@ -24,7 +24,10 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          # Pin to 3.9 so unchanged averages stay byte-for-byte with the
+          # local pipeline. Newer Python prints the same floats differently
+          # and would commit the file every weekday.
+          python-version: "3.9"
 
       - name: Pull BLS series and write sparklines
         env:
