@@ -1,0 +1,45 @@
+name: Update insights sparklines
+
+on:
+  schedule:
+    # 14:30 UTC on weekdays is 9:30am Eastern Standard Time and 10:30am
+    # Eastern Daylight Time, after the 8:30am Bureau of Labor Statistics releases.
+    - cron: "30 14 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-insights-sparklines
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Pull BLS series and write sparklines
+        env:
+          BLS_REGISTRATION_KEY: ${{ secrets.BLS_REGISTRATION_KEY }}
+        run: python3 scripts/insights/update_sparklines.py
+
+      - name: Commit and push when the data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- "nextjs-breaking-ground/src/data/insights-sparklines.json"
+          if git diff --cached --quiet; then
+            echo "Sparkline data is unchanged."
+            exit 0
+          fi
+          period=$(python3 -c "import json; print(json.load(open('nextjs-breaking-ground/src/data/insights-sparklines.json'))['latest_period'])")
+          git commit -m "feat(data): update sparkline data ${period}"
+          git push

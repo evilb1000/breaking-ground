@@ -1,0 +1,98 @@
+{
+  "Overhead Economic Indicators": {
+    "CUUR0000SA0": "Consumer Price Index (CPI-U)",
+    "WPUFD4": "Producer Price Index (PPI For Final Demand)",
+    "LNS14000000": "Unemployment Rate",
+    "LNS11300000": "Labor Force Participation Rate",
+    "CES2000000001": "Construction Employment"
+  },
+  "Construction Indexes and Inputs": {
+    "WPUFD43": "Final Demand Construction",
+    "WPUIP230000": "Inputs to Construction Industries",
+    "WPUIP23000012": "Inputs to Construction Industries, Energy",
+    "WPUIP2300001": "Inputs to Construction Industries, Goods",
+    "WPUIP23000013": "Inputs to Construction Industries, Goods Less Foods",
+    "WPUIP2300002": "Inputs to Construction Industries, Services",
+    "WPU80": "Construction (Partial)"
+  },
+  "Contractors/Services": {
+    "PCU23821X23821X": "Electrical Contractors",
+    "PCU23822X23822X": "Plumbing Contractors",
+    "PCU23816X23816X": "Roofing Contractors",
+    "PCU23811X23811X": "Concrete Contractors",
+    "WPU4532": "Engineering Services",
+    "WPU4531": "Architectural Services"
+  },
+  "Metals": {
+    "WPU102502": "Copper and Brass Mill Shapes",
+    "WPU102301": "Copper Base Scrap",
+    "WPU1017": "Steel Mill Products",
+    "WPU107405": "Fabricated Structural Metal",
+    "WPU1074051": "Fabricated Structural Metal Bar Joists and Rebar",
+    "WPU10740553": "Fabricated Structural Metal for Bridges",
+    "WPU10740514": "Fabricated Structural Metal for Non-Industrial Buildings",
+    "WPU1076": "Fabricated Steel Plate",
+    "WPU1012": "Iron and Steel Scrap",
+    "WPU101212": "Stainless and Alloy Steel Scrap",
+    "WPU1079": "Prefabricated Metal Buildings",
+    "WPU107408": "Ornamental and Architectural Metal Work",
+    "WPU1073": "Sheet Metal Products",
+    "WPU101706": "Steel Pipe and Tube",
+    "WPU102501": "Aluminum Mill Shapes"
+  },
+  "Concrete": {
+    "WPU1333": "Ready Mixed Concrete",
+    "WPU1332": "Concrete Pipe",
+    "WPU133": "Concrete Products",
+    "WPU1334": "Precast Concrete Products",
+    "WPU1335": "Prestressed Concrete Products",
+    "WPU1331": "Concrete Block and Brick",
+    "WPU1342": "Brick and Structural Clay Tile",
+    "WPU1322": "Cement",
+    "WPU13710102": "Gypsum Building Materials"
+  },
+  "Asphalts": {
+    "WPU057303": "#2 Diesel Fuel",
+    "WPU058102": "Asphalt (At Refinery)",
+    "WPU136": "Asphalt Felts and Coatings",
+    "WPU1361": "Prepared Asphalt and Tar Roofing and Siding Products",
+    "WPU1394": "Paving Mixtures"
+  },
+  "General": {
+    "WPU0721": "Plastic Construction Products",
+    "WPUSI004011": "Lumber and Plywood",
+    "WPU1392": "Insulation Materials",
+    "WPU3012": "Truck Transportation of Freight",
+    "WPU07120105": "Truck and Bus (Inc Off Highway) Pneumatic Tires",
+    "WPU443": "Const, Mining & Forestry Machine and Equipment. Rental and Leasing",
+    "WPU112": "Construction Machinery and Equipment"
+  },
+  "Construction Types": {
+    "WPU062101": "Architectural Coatings",
+    "WPU1311": "Flat Glass",
+    "WPU1321": "Construction and Sand/Gravel/Crushed Stone",
+    "WPUFD432": "Construction for Government",
+    "WPUIP231200": "New Nonresidential Construction",
+    "WPU801": "New Nonresidential Building Construction",
+    "WPU801101": "New Warehouse Building Construction",
+    "WPU801102": "New School Building Construction",
+    "WPU801103": "New Office Building Construction",
+    "WPU801104": "New Industrial Building Construction",
+    "WPU801105": "New Health Care Building Construction",
+    "WPU802": "Maint & Repair of Nonres Buildings (Partial)",
+    "WPUFD431": "Construction for Private Capital Investment",
+    "WPUIP231100": "New Residential Construction",
+    "WPUIP231120": "Multifamily",
+    "WPUIP231211": "Commercial Structures",
+    "WPUIP231212": "Healthcare Structures",
+    "WPUIP231220": "Industrial Structures",
+    "WPUIP231230": "Other Non Residential",
+    "WPUIP231231": "Highways and Streets",
+    "WPUIP231232": "Power and Communications Structures",
+    "WPUIP231233": "Education and Vocational Structures",
+    "WPUIP231234": "Other Misc. Non Residential Construction",
+    "WPUIP232000": "Maintenance and Repair Construction",
+    "WPUIP232100": "Residential Maintenance and Repair",
+    "WPUIP232200": "Nonresidential Maintenance and Repair"
+  }
+}
