@@ -16,7 +16,9 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    # ubuntu-latest is Ubuntu 26.04, which has no Python 3.9 build.
+    # Ubuntu 24.04 still provides 3.9, which keeps unchanged averages byte-stable.
+    runs-on: ubuntu-24.04
     steps:
       - name: Check out main
         uses: actions/checkout@v4
