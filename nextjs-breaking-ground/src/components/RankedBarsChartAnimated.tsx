@@ -21,7 +21,7 @@ function formatValue(value: number, format: string) {
 }
 
 function formatDetail(detail: string) {
-  return detail.replace(/\b(\d+)\b/g, (match) => Number(match).toLocaleString("en-US"))
+  return detail.replace(/\b(\d+)\b/g, (match) => (match.length === 4 ? match : Number(match).toLocaleString("en-US")))
 }
 
 function useKpiT(inView: boolean) {

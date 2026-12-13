@@ -1,6 +1,47 @@
 import {client} from '@/sanity/client'
 import {NextResponse} from 'next/server'
 
+function parseCsv(text: string) {
+  const rows: string[][] = []
+  let row: string[] = []
+  let field = ''
+  let quoted = false
+  const src = text.replace(/^\uFEFF/, '')
+  for (let i = 0; i < src.length; i += 1) {
+    const ch = src[i]
+    if (quoted) {
+      if (ch === '"') {
+        if (src[i + 1] === '"') {
+          field += '"'
+          i += 1
+        } else {
+          quoted = false
+        }
+      } else {
+        field += ch
+      }
+    } else if (ch === '"') {
+      quoted = true
+    } else if (ch === ',') {
+      row.push(field)
+      field = ''
+    } else if (ch === '\n' || ch === '\r') {
+      if (ch === '\r' && src[i + 1] === '\n') i += 1
+      row.push(field)
+      field = ''
+      if (row.some((cell) => cell.trim() !== '')) rows.push(row)
+      row = []
+    } else {
+      field += ch
+    }
+  }
+  if (field.length || row.length) {
+    row.push(field)
+    if (row.some((cell) => cell.trim() !== '')) rows.push(row)
+  }
+  return rows
+}
+
 export async function GET(
   request: Request,
   {params}: {params: Promise<{id: string}>}
@@ -36,10 +77,9 @@ export async function GET(
         const csvResponse = await fetch(parsedUrl.toString())
         if (csvResponse.ok) {
           const csvText = await csvResponse.text()
-          const lines = csvText.trim().split(/\r?\n/)
-          const headers = lines[0]?.split(',')?.map((h: string) => h.trim()) || []
-          csvData = lines.slice(1).map((l: string) => {
-            const cols = l.split(',')
+          const table = parseCsv(csvText)
+          const headers = (table[0] || []).map((h) => h.trim())
+          csvData = table.slice(1).map((cols) => {
             const obj: Record<string, string> = {}
             headers.forEach((h, i) => (obj[h] = (cols[i] ?? '').trim()))
             return obj

@@ -26,6 +26,22 @@ function formatSigned(value: number) {
   return `${rounded < 0 ? "−" : "+"}${body}`
 }
 
+function formatRate(value: number) {
+  return `${value.toFixed(1)}%`
+}
+
+function formatRateSigned(value: number) {
+  const body = Math.abs(value).toFixed(1)
+  return `${value < 0 ? "−" : "+"}${body}%`
+}
+
+function formatYear(year: number) {
+  if (Number.isInteger(year)) return String(year)
+  const quarter = Math.round((year - Math.floor(year)) * 4)
+  if (quarter <= 0 || quarter >= 4) return String(Math.round(year))
+  return `${Math.floor(year)} Q${quarter + 1}`
+}
+
 function linePath(points: Array<{x: number; y: number}>) {
   if (points.length < 2) return ""
   return points.map((p, i) => `${i === 0 ? "M" : "L"}${p.x.toFixed(2)} ${p.y.toFixed(2)}`).join(" ")
@@ -105,10 +121,16 @@ export default function DecadeLinesChartAnimated({
     const single = series.length === 1 ? series[0] : null
     const minValue = Math.min(...values)
     const maxValue = Math.max(...values)
+    const isRate = Math.max(...values.map((value) => Math.abs(value))) < 1000
 
     let yMin = 0
     let yMax = niceMax(maxValue)
-    if (single) {
+    if (isRate) {
+      const span = Math.max(maxValue - minValue, 1)
+      const pad = span * 0.18
+      yMin = minValue >= 0 ? 0 : minValue - pad
+      yMax = maxValue <= 0 ? 0 : maxValue + pad
+    } else if (single) {
       const pad = Math.max(4000, (maxValue - minValue) * 0.35)
       yMin = Math.floor((minValue - pad) / 2000) * 2000
       yMax = Math.ceil((maxValue + pad) / 2000) * 2000
@@ -136,7 +158,7 @@ export default function DecadeLinesChartAnimated({
     const leader = changes[0] ? changes.reduce((best, row) => (row.delta > best.delta ? row : best), changes[0]) : null
     const combined = changes.reduce((sum, row) => sum + row.delta, 0)
 
-    return {series, years, single, yMin, yMax, peak, drop, latest, leader, combined, firstYear, lastYear}
+    return {series, years, single, yMin, yMax, peak, drop, latest, leader, combined, firstYear, lastYear, isRate}
   }, [data])
 
   const width = parsed.single ? 640 : 700
@@ -162,10 +184,14 @@ export default function DecadeLinesChartAnimated({
     ? [parsed.yMin, parsed.yMin + (parsed.yMax - parsed.yMin) / 2, parsed.yMax]
     : [0, parsed.yMax / 2, parsed.yMax]
 
-  const title = chartTitle || "DECENNIAL POPULATION"
-  const eyebrow = yLabel || "CENSUS"
-  const subtitle = xLabel || "Decennial Census resident population"
-  const source = caption?.trim() || "Source: U.S. Census Bureau, decennial Census, April 1."
+  const title = chartTitle || (parsed.isRate ? "RATE SERIES" : "DECENNIAL POPULATION")
+  const eyebrow = yLabel || (parsed.isRate ? "RATES" : "CENSUS")
+  const subtitle = xLabel || (parsed.isRate ? "Annual or quarterly readings" : "Decennial Census resident population")
+  const source = caption?.trim() || (parsed.isRate ? "" : "Source: U.S. Census Bureau, decennial Census, April 1.")
+  const formatValue = parsed.isRate ? formatRate : formatCount
+  const formatDelta = parsed.isRate ? formatRateSigned : formatSigned
+  const axisYears = parsed.years.length > 12 ? parsed.years.filter((year) => Number.isInteger(year)) : parsed.years
+  const labelEveryPoint = Boolean(parsed.single && parsed.single.points.length <= 10)
 
   const endLabels = parsed.single
     ? []
@@ -175,9 +201,16 @@ export default function DecadeLinesChartAnimated({
           return {id: item.id, label: item.label, color: seriesColors[index], y: yOf(last.value), x: xOf(last.year)}
         })
         raw.sort((a, b) => a.y - b.y)
-        const gap = 12
+        const gap = 18
         for (let i = 1; i < raw.length; i += 1) {
           if (raw[i].y - raw[i - 1].y < gap) raw[i].y = raw[i - 1].y + gap
+        }
+        if (raw.length) {
+          const floor = height - pad.bottom - 6
+          const overflow = raw[raw.length - 1].y - floor
+          if (overflow > 0) {
+            for (const item of raw) item.y -= overflow
+          }
         }
         return raw
       })()
@@ -199,20 +232,24 @@ export default function DecadeLinesChartAnimated({
           {parsed.single && parsed.peak && parsed.drop && parsed.latest ? (
             <>
               <div className="dl-kpi">
-                <dd>{formatCount(parsed.peak.value * kpiT)}</dd>
-                <dt>{parsed.peak.year} Census high · all-time peak</dt>
-              </div>
-              <div className="dl-kpi">
-                <dd>{formatSigned(parsed.drop.delta * kpiT)}</dd>
+                <dd>{formatValue(parsed.peak.value * kpiT)}</dd>
                 <dt>
-                  {parsed.drop.from.year}–{parsed.drop.to.year} change · the decade that broke the high
+                  {formatYear(parsed.peak.year)} {parsed.isRate ? "high" : "Census high · all-time peak"}
                 </dt>
               </div>
               <div className="dl-kpi">
-                <dd>{formatCount(parsed.latest.value * kpiT)}</dd>
+                <dd>{formatDelta(parsed.drop.delta * kpiT)}</dd>
                 <dt>
-                  {parsed.latest.year} Census · still {formatCount(parsed.peak.value - parsed.latest.value)} below{" "}
-                  {parsed.peak.year}
+                  {formatYear(parsed.drop.from.year)}–{formatYear(parsed.drop.to.year)}{" "}
+                  {parsed.isRate ? "· largest move" : "change · the decade that broke the high"}
+                </dt>
+              </div>
+              <div className="dl-kpi">
+                <dd>{formatValue(parsed.latest.value * kpiT)}</dd>
+                <dt>
+                  {parsed.isRate
+                    ? `${formatYear(parsed.latest.year)} · latest reading`
+                    : `${parsed.latest.year} Census · still ${formatCount(parsed.peak.value - parsed.latest.value)} below ${parsed.peak.year}`}
                 </dt>
               </div>
             </>
@@ -220,18 +257,19 @@ export default function DecadeLinesChartAnimated({
             <>
               <div className="dl-kpi">
                 <dd>{Math.round(parsed.series.length * kpiT)}</dd>
-                <dt>Townships up more than 5%</dt>
+                <dt>{parsed.isRate ? "Series" : "Townships up more than 5%"}</dt>
               </div>
               <div className="dl-kpi">
-                <dd>{formatSigned(parsed.leader.delta * kpiT)}</dd>
+                <dd>{formatDelta(parsed.leader.delta * kpiT)}</dd>
                 <dt>
-                  {parsed.leader.item.label} · {formatCount(parsed.leader.start)} → {formatCount(parsed.leader.end)}
+                  {parsed.leader.item.label} · {formatValue(parsed.leader.start)} → {formatValue(parsed.leader.end)}
                 </dt>
               </div>
               <div className="dl-kpi">
-                <dd>{formatSigned(parsed.combined * kpiT)}</dd>
+                <dd>{formatDelta(parsed.combined * kpiT)}</dd>
                 <dt>
-                  Combined headcount · {parsed.firstYear}–{parsed.lastYear}
+                  {parsed.isRate ? "Combined change" : "Combined headcount"} · {formatYear(parsed.firstYear)}–
+                  {formatYear(parsed.lastYear)}
                 </dt>
               </div>
             </>
@@ -253,14 +291,14 @@ export default function DecadeLinesChartAnimated({
             <g key={tick}>
               <line x1={pad.left} x2={width - pad.right} y1={y} y2={y} stroke="var(--hr-track)" strokeWidth="1" />
               <text x={pad.left - 8} y={y + 3} textAnchor="end" fill="var(--hr-muted)" fontSize="9" fontWeight={600}>
-                {formatCount(tick)}
+                {formatValue(tick)}
               </text>
             </g>
           )
         })}
-        {parsed.years.map((year) => (
+        {axisYears.map((year) => (
           <text key={year} x={xOf(year)} y={height - 6} textAnchor="middle" fill="var(--hr-muted)" fontSize="10" fontWeight={600}>
-            {year}
+            {formatYear(year)}
           </text>
         ))}
         {parsed.series.map((item, index) => {
@@ -279,7 +317,7 @@ export default function DecadeLinesChartAnimated({
               {plotted.map((point) => (
                 <g key={`${item.id}-${point.year}`} className="dl-dot" transform={`translate(${point.x} ${point.y})`}>
                   <circle r={parsed.single ? 5 : 3} fill={parsed.single ? interpolatePosterScale(theme.scale, (point.year - yearMin) / span) : seriesColors[index]} />
-                  {parsed.single && point.year !== parsed.peak?.year ? (
+                  {labelEveryPoint && point.year !== parsed.peak?.year ? (
                     <text
                       y={16}
                       textAnchor="middle"
@@ -287,7 +325,7 @@ export default function DecadeLinesChartAnimated({
                       fontSize="9"
                       fontWeight={600}
                     >
-                      {formatCount(point.value)}
+                      {formatValue(point.value)}
                     </text>
                   ) : null}
                 </g>
@@ -298,7 +336,7 @@ export default function DecadeLinesChartAnimated({
         {parsed.peak && parsed.single ? (
           <g className="dl-peak" transform={`translate(${xOf(parsed.peak.year)} ${yOf(parsed.peak.value)})`}>
             <text y="-28" textAnchor="middle" fill="var(--hr-label)" fontSize="9" fontWeight={700}>
-              PEAK {formatCount(parsed.peak.value)}
+              PEAK {formatValue(parsed.peak.value)}
             </text>
           </g>
         ) : null}
@@ -313,7 +351,7 @@ export default function DecadeLinesChartAnimated({
       </svg>
 
       <figcaption className="dl-caption">
-        <p className="dl-caption-label">CENSUS COUNTS</p>
+        <p className="dl-caption-label">{parsed.isRate ? "RATES" : "CENSUS COUNTS"}</p>
         <p className="dl-source">{source}</p>
       </figcaption>
     </figure>
